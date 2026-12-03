@@ -288,7 +288,3 @@ form { margin-top: 34px; }
   .hero-slide-controls { left: 16px; bottom: 20px; transform: none; }
 }
 
-.section-intro .funding-heading { font-size: clamp(28px,2.7vw,38px); line-height: 1.4; letter-spacing: -.045em; }
-@media (max-width: 767px) {
-  .section-intro .funding-heading { font-size: clamp(20px,5.15vw,30px); line-height: 1.5; letter-spacing: -.05em; }
-}
