@@ -262,7 +262,6 @@ form { margin-top: 34px; }
 .campaign-summary dd { margin: 3px 0 0; color: #926325; font-size: clamp(26px,2.35vw,34px); line-height: 1.25; letter-spacing: -.045em; font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .campaign-summary dd span { margin-left: 3px; font-size: .53em; font-weight: 650; }
 .campaign-summary dd span:first-child { margin-inline: 2px; }
-.campaign-basis { margin: 12px 0 0; color: #65707b; font-size: 13px; line-height: 1.6; }
 .hero-slide-controls { bottom: 25px; }
 .hero.is-campaign-active .hero-slide-controls { background: #efe4d0; border-color: #cbbc9f; box-shadow: none; }
 .hero.is-campaign-active .hero-slide-controls > button { color: #263e54; }
@@ -286,6 +285,5 @@ form { margin-top: 34px; }
   .campaign-summary dl > div + div { padding-left: 12px; }
   .campaign-summary dd { font-size: clamp(23px,6.4vw,28px); }
   .campaign-summary dt { font-size: 14px; }
-  .campaign-basis { font-size: 13px; }
   .hero-slide-controls { left: 16px; bottom: 20px; transform: none; }
 }
