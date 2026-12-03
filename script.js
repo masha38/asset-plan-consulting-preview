@@ -29,6 +29,9 @@ if (hero && heroRotator) {
     const campaignIsActive = activeSlide === 1;
     hero.classList.toggle("is-campaign-active", campaignIsActive);
     campaignMedia?.setAttribute("aria-hidden", String(!campaignIsActive));
+    if (campaignMedia) campaignMedia.inert = !campaignIsActive;
+    const diagnosticCard = hero.querySelector(".diagnostic-card");
+    if (diagnosticCard) diagnosticCard.inert = campaignIsActive;
     heroCopy?.setAttribute("aria-hidden", String(campaignIsActive));
     if (heroCopy) heroCopy.inert = campaignIsActive;
     dots.forEach((dot, index) => {
