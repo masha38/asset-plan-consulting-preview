@@ -288,3 +288,7 @@ form { margin-top: 34px; }
   .hero-slide-controls { left: 16px; bottom: 20px; transform: none; }
 }
 
+@media (min-width: 768px) {
+  .funding-intro { grid-template-columns: .4fr 1.6fr; }
+  .funding-heading { white-space: nowrap; }
+}
