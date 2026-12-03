@@ -244,15 +244,17 @@ form { margin-top: 34px; }
 /* Both slides share the same typography and content origin. */
 .campaign-inner { grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); gap: 32px; }
 .hero.is-campaign-active .campaign-copy { opacity: 1; visibility: visible; transform: translateY(-20px); pointer-events: auto; }
-.hero.is-campaign-active .diagnostic-card { visibility: hidden; pointer-events: none; }
+.hero.is-campaign-active > .hero-inner { z-index: 3; pointer-events: none; }
+.hero.is-campaign-active .diagnostic-card { visibility: visible; pointer-events: auto; }
 .campaign-copy .eyebrow { color: #976a2f; }
 .campaign-label { margin: -8px 0 18px; color: #526171; font-size: 17px; font-weight: 650; }
 .campaign-title { font-weight: 700; }
 .campaign-title em { color: #a8752d; }
 .campaign-copy .hero-description { color: #41546a; }
-.campaign-visual { position: absolute; right: -1%; top: 50%; width: 53%; max-width: 650px; transform: translateY(-50%); opacity: .24; pointer-events: none; -webkit-mask-image: linear-gradient(90deg,transparent 0%,rgba(0,0,0,.15) 20%,#000 65%); mask-image: linear-gradient(90deg,transparent 0%,rgba(0,0,0,.15) 20%,#000 65%); }
+.campaign-visual { position: absolute; right: 420px; top: 285px; width: calc(100% - 440px); max-width: 560px; pointer-events: none; -webkit-mask-image: linear-gradient(90deg,transparent 0%,rgba(0,0,0,.1) 24%,rgba(0,0,0,.4) 55%,#000 78%); mask-image: linear-gradient(90deg,transparent 0%,rgba(0,0,0,.1) 24%,rgba(0,0,0,.4) 55%,#000 78%); }
 .campaign-image-crop { position: relative; width: 100%; aspect-ratio: 575 / 515; overflow: hidden; }
-.campaign-image-crop img { position: absolute; width: 308.52%; max-width: none; height: auto; left: -109.56%; top: -34.95%; }
+.campaign-image-crop img { position: absolute; width: 308.52%; max-width: none; height: auto; left: -109.56%; top: -34.95%; opacity: .17; }
+.campaign-image-crop .campaign-image-highlight { opacity: .74; clip-path: inset(15% .6% 31% 59.5%); }
 .campaign-inner { grid-template-columns: minmax(0,1fr) 370px; gap: 70px; min-height: 729px; }
 .campaign-copy { position: relative; z-index: 1; }
 .hero-slide-controls { bottom: 25px; }
@@ -260,15 +262,17 @@ form { margin-top: 34px; }
 .hero.is-campaign-active .hero-slide-controls > button { color: #263e54; }
 @media (max-width: 1024px) and (min-width: 768px) {
   .campaign-inner { grid-template-columns: minmax(0,1fr) 350px; gap: 36px; }
+  .campaign-visual { right: 374px; width: calc(100% - 390px); max-width: 470px; top: 300px; }
 }
 @media (max-width: 767px) {
   .hero-campaign-media { inset: 0; height: auto; min-height: 0; max-height: none; }
-  .hero.is-campaign-active > .hero-inner { visibility: hidden; }
+  .hero.is-campaign-active > .hero-inner { visibility: visible; }
+  .hero.is-campaign-active > .hero-inner .diagnostic-card { margin-top: 190px; }
   .hero.is-campaign-active > .hero-inner .hero-copy { display: block; }
   .hero.is-campaign-active .hero-inner { padding-top: 59px; }
   .hero.is-campaign-active .campaign-copy { display: block; transform: translateY(-10px); }
   .campaign-inner { grid-template-columns: 1fr; gap: 42px; min-height: auto; }
   .campaign-title { overflow-wrap: break-word; }
-  .campaign-visual { top: 540px; right: -6%; width: 100%; max-width: 550px; opacity: .2; transform: none; }
+  .campaign-visual { top: 440px; right: 0; width: 88%; max-width: 330px; }
   .hero-slide-controls { left: 16px; bottom: 20px; transform: none; }
 }
