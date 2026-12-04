@@ -241,24 +241,21 @@ form { margin-top: 34px; }
   .hero-foot { padding: 24px 20px; }
 }
 
-/* Campaign: quiet artwork, readable figures, shared quick check. */
+/* Both slide headings share the same type scale and content origin. */
 .hero.is-campaign-active .campaign-copy { opacity: 1; visibility: visible; transform: translateY(-20px); pointer-events: auto; }
 .hero.is-campaign-active > .hero-inner { z-index: 3; pointer-events: none; }
 .hero.is-campaign-active .diagnostic-card { visibility: visible; pointer-events: auto; box-shadow: none; }
 .campaign-copy .eyebrow { color: #976a2f; }
-.campaign-title { font-weight: 700; font-size: clamp(42px,3.8vw,56px); line-height: 1.25; }
+.campaign-title { font-weight: 700; }
 .campaign-title em { color: #a8752d; }
-.campaign-copy .hero-description { color: #41546a; margin-bottom: 0; }
+.campaign-copy .hero-description { color: #41546a; }
 .campaign-inner { grid-template-columns: minmax(0,1fr) 370px; gap: 70px; min-height: 729px; }
-.campaign-copy { position: relative; z-index: 1; align-self: start; margin-top: 90px; }
-.campaign-copy { align-self: center; margin-top: 0; padding-right: clamp(195px,19vw,255px); }
-.campaign-title-intro { display: block; margin-bottom: 15px; font-size: clamp(21px,2vw,27px); line-height: 1.45; letter-spacing: -.035em; color: #405166; font-weight: 650; }
-.campaign-title em { display: block; color: #a8752d; }
-.campaign-copy .hero-description { margin: 25px 0 30px; }
-.campaign-portrait { position: absolute; right: 0; bottom: -10px; width: clamp(185px,18vw,240px); margin: 0; pointer-events: none;  }
-.campaign-portrait img { display: block; width: 100%; height: auto; -webkit-mask-image: linear-gradient(0deg,transparent 0%,#000 8%,#000 100%); mask-image: linear-gradient(0deg,transparent 0%,#000 8%,#000 100%); }
-.campaign-portrait figcaption { margin-top: 10px; color: #536171; font-size: 14px; font-weight: 650; text-align: center; }
-.campaign-portrait figcaption strong { display: block; margin-bottom: 2px; color: #263b52; font-size: 18px; }
+.campaign-copy { position: relative; z-index: 1; align-self: center; margin: 0; padding: 0; }
+.campaign-portrait { position: absolute; left: 0; top: calc(100% + 22px); display: flex; align-items: center; gap: 18px; margin: 0; }
+.campaign-portrait-frame { width: 92px; flex: 0 0 92px; padding: 5px; background: #fff; border: 1px solid #d8c9ae; border-radius: 14px; }
+.campaign-portrait img { display: block; width: 100%; height: auto; object-fit: contain; }
+.campaign-portrait figcaption { color: #536171; font-size: 14px; font-weight: 650; }
+.campaign-portrait figcaption strong { display: block; margin-bottom: 3px; color: #263b52; font-size: 20px; }
 .campaign-portrait figcaption span { display: block; }
 .hero-slide-controls { bottom: 25px; }
 .hero.is-campaign-active .hero-slide-controls { background: #efe4d0; border-color: #cbbc9f; box-shadow: none; }
@@ -275,10 +272,9 @@ form { margin-top: 34px; }
   .hero.is-campaign-active .campaign-inner { padding-top: 59px; }
   .campaign-copy { margin-top: 0; padding-right: 0; }
   .campaign-portrait { display: none; }
-  .campaign-title-intro { font-size: 21px; }
-  .campaign-description-break { display: none; }
   .hero.is-campaign-active .campaign-copy { display: block; transform: translateY(-10px); margin-top: 0; }
   .campaign-title { overflow-wrap: break-word; }
+  .campaign-title br { display: none; }
   .hero-slide-controls { left: 16px; bottom: 20px; transform: none; }
 }
 
