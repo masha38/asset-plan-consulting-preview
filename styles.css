@@ -289,6 +289,6 @@ form { margin-top: 34px; }
 }
 
 @media (min-width: 768px) {
-  .funding-intro { grid-template-columns: .66fr 1.34fr; }
-  .funding-heading { white-space: nowrap; }
+  .funding-intro { grid-template-columns: .72fr 1.28fr; gap: 64px; }
+  .funding-heading { white-space: nowrap; padding-left: 20px; }
 }
