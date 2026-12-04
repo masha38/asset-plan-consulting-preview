@@ -292,3 +292,7 @@ form { margin-top: 34px; }
   .funding-intro { grid-template-columns: .72fr 1.28fr; gap: 64px; }
   .funding-heading { white-space: nowrap; padding-left: 20px; }
 }
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .funding-intro { gap: 38px; }
+}
