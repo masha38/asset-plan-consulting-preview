@@ -254,10 +254,10 @@ form { margin-top: 34px; }
 .campaign-title { max-width: calc(100% - 160px); }
 .campaign-copy .hero-description { max-width: calc(100% - 170px); }
 .hero.is-campaign-active .campaign-copy { transform: translateY(calc(-20px + clamp(30px,2.67vw,38.4px))); }
-.campaign-portrait { position: absolute; right: -8px; top: 28px; width: 175px; margin: 0; }
-.campaign-portrait-frame { width: 100%; background: #f6f0e5; isolation: isolate; }
-.campaign-portrait-frame img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; filter: brightness(1.055); clip-path: polygon(18% 0,55% 0,55% 30%,80% 39%,80% 75%,68% 100%,0 100%,0 63%,9% 60%,12% 39%,22% 30%); -webkit-mask-image: linear-gradient(0deg,transparent 0%,#000 7%,#000 100%); mask-image: linear-gradient(0deg,transparent 0%,#000 7%,#000 100%); }
-.campaign-portrait figcaption { position: absolute; top: 5px; right: -12px; }
+.campaign-portrait { z-index: -1; --portrait-top: calc(54px + clamp(60px,5.34vw,76.8px)); position: absolute; right: -15px; top: var(--portrait-top); width: auto; height: calc(100% - var(--portrait-top)); aspect-ratio: 253 / 344; margin: 0; }
+.campaign-portrait-frame { width: 100%; height: 100%; background: #f6f0e5; isolation: isolate; }
+.campaign-portrait-frame img { display: block; width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; filter: brightness(1.055); clip-path: polygon(18% 0,55% 0,55% 30%,80% 39%,80% 75%,68% 100%,0 100%,0 63%,9% 60%,12% 39%,22% 30%); -webkit-mask-image: linear-gradient(0deg,transparent 0%,rgba(0,0,0,.65) 9%,#000 20%,#000 100%); mask-image: linear-gradient(0deg,transparent 0%,rgba(0,0,0,.65) 9%,#000 20%,#000 100%); }
+.campaign-portrait figcaption { position: absolute; top: -118px; right: 8px; }
 .hero-slide-controls { bottom: 25px; }
 .hero.is-campaign-active .hero-slide-controls { background: #efe4d0; border-color: #cbbc9f; box-shadow: none; }
 .hero.is-campaign-active .hero-slide-controls > button { color: #263e54; }
@@ -290,15 +290,16 @@ form { margin-top: 34px; }
 
 @media (min-width: 1280px) {
   .campaign-title, .campaign-copy .hero-description { max-width: 500px; }
-  .campaign-portrait { right: -55px; width: 240px; }
+  .campaign-portrait { right: -65px; }
 }
 
 @media (min-width: 768px) and (max-width: 920px) {
-  .campaign-portrait { top: calc(100% + 24px); bottom: auto; }
+  .campaign-portrait { top: calc(100% + 24px); bottom: auto; width: 190px; height: auto; }
+  .campaign-portrait figcaption { top: 0; right: -25px; }
   .campaign-title { max-width: none; font-size: 42px; }
   .campaign-copy .hero-description { max-width: none; }
   .hero.is-campaign-active { min-height: 1060px; }
 }
 
-.cpa-credential-logo { position: relative; display: block; width: 88px; height: 70px; overflow: hidden; border-radius: 8px; }
-.cpa-credential-logo img { position: absolute; display: block; width: 230%; max-width: none; height: auto; left: -130%; top: -20%; }
+.cpa-credential-logo { position: relative; display: block; width: 112px; height: 112px; overflow: hidden; border: 1px solid #dfcfb1; border-radius: 50%; background: #fff; }
+.cpa-credential-logo img { position: absolute; display: block; width: 207%; max-width: none; height: auto; left: -113%; top: 0; }
