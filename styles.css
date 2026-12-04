@@ -251,10 +251,10 @@ form { margin-top: 34px; }
 .campaign-copy .hero-description { color: #41546a; }
 .campaign-inner { grid-template-columns: minmax(0,1fr) 370px; gap: 70px; min-height: 729px; }
 .campaign-copy { position: relative; z-index: 1; align-self: center; margin: 0; padding: 0; }
-.campaign-portrait { position: absolute; left: 0; top: calc(100% + 22px); display: flex; align-items: center; gap: 18px; margin: 0; }
-.campaign-portrait-frame { width: 92px; flex: 0 0 92px; padding: 5px; background: #fff; border: 1px solid #d8c9ae; border-radius: 14px; }
-.campaign-portrait img { display: block; width: 100%; height: auto; object-fit: contain; }
-.campaign-portrait figcaption { color: #536171; font-size: 14px; font-weight: 650; }
+.campaign-portrait { position: absolute; left: auto; right: 0; top: auto; bottom: -80px; display: flex; flex-direction: column; align-items: center; gap: 12px; width: 190px; margin: 0; }
+.campaign-portrait-frame { width: 190px; height: 190px; flex: 0 0 190px; overflow: hidden; background: #fff; border: 1px solid #d8c9ae; border-radius: 50%; }
+.campaign-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; transform: translateX(-10%) scale(1.8); transform-origin: left top; }
+.campaign-portrait figcaption { color: #536171; font-size: 15px; font-weight: 650; text-align: center; }
 .campaign-portrait figcaption strong { display: block; margin-bottom: 3px; color: #263b52; font-size: 20px; }
 .campaign-portrait figcaption span { display: block; }
 .hero-slide-controls { bottom: 25px; }
@@ -285,4 +285,14 @@ form { margin-top: 34px; }
 
 @media (min-width: 768px) and (max-width: 1024px) {
   .funding-intro { gap: 38px; }
+}
+
+@media (min-width: 1280px) {
+  .campaign-portrait { right: -90px; width: 220px; bottom: -95px; }
+  .campaign-portrait-frame { width: 220px; height: 220px; flex-basis: 220px; }
+}
+
+@media (min-width: 768px) and (max-width: 920px) {
+  .campaign-portrait { top: calc(100% + 24px); bottom: auto; }
+  .hero.is-campaign-active { min-height: 1060px; }
 }
